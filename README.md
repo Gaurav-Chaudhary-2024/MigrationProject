@@ -94,31 +94,24 @@ These methods enable the system to move beyond simple interpolation and generate
 ## 👥 Contributions
 
 This project was developed as a **team effort**, with clearly defined roles:
+- **Khevika Gaur**
+  - Project Lead & Primary Developer   
+  - Developed the initial prototype  
+  - Built the first prediction model  
+  - Implemented single-year data input and forecasting logic
+  - Implemented the core mathematical prediction model
 
 - **Gaurav Chaudhary**  
-  - Project Lead & Primary Developer  
   - Designed overall system architecture  
-  - Implemented the core mathematical prediction model  
   - Developed the second (final) prototype  
   - Added multi-year input support using matrix operations  
   - Integrated graphical output and equation display cards  
-  - Managed repository and final integration  
+  - Managed repository and final integration    
 
-- **khevikagaur**  
-  - Developed the initial prototype  
-  - Built the first prediction model  
-  - Implemented single-year data input and forecasting logic  
-
-- **Shubhra469**  
+- **Shubhra**  
   - Designed and implemented the complete user interface  
   - Handled layout, styling, and responsiveness  
-  - Fixed last-minute variable issues and version mismatches  
-
-- **[Name – Person 4]**  
-  - _[Add contribution details here]_  
-
-- **[Name – Person 5]**  
-  - _[Add contribution details here]_  
+  - Fixed last-minute variable issues and version mismatches 
 
 > 🔍 Individual contributions are accurately reflected in the repository’s commit history.
 
